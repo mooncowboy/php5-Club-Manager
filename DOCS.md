@@ -14,20 +14,20 @@ The current application is a legacy PHP 5.6 web application built using a proced
 
 ```mermaid
 graph TD
-    User[Web Browser]
+    User["Web Browser"]
     
     subgraph "Application Server (Apache/PHP)"
-        Index[index.php (Login)]
-        Home[home.php (Dashboard)]
-        Pages[Specific Pages<br/>(e.g., manage_members.php)]
+        Index["index.php (Login)"]
+        Home["home.php (Dashboard)"]
+        Pages["Specific Pages<br/>(e.g., manage_members.php)"]
         
-        Funcs[funs.php<br/>(Helper Functions)]
-        Config[dbconfig.php<br/>(DB Connection)]
+        Funcs["funs.php<br/>(Helper Functions)"]
+        Config["dbconfig.php<br/>(DB Connection)"]
     end
     
     subgraph "Data Storage"
-        DB[(MySQL Database)]
-        FS[File System<br/>(imgs/ folder)]
+        DB[("MySQL Database")]
+        FS["File System<br/>(imgs/ folder)"]
     end
 
     User --> Index
